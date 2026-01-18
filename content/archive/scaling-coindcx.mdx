@@ -1,0 +1,22 @@
+---
+title: "Scaling at Speed: Lessons from CoinDCX"
+date: "2023-11-22"
+description: "Reflections on handling hypergrowth, designing resilient systems, and the chaos of scaling a crypto unicorn."
+tags: ["Scaling", "Engineering", "Crypto"]
+---
+
+At **CoinDCX**, "fast" was an understatement. We weren't just building a product; we were racing to keep up with a market that never slept.
+
+## The Challenge
+
+Crypto markets are volatile. Traffic spikes aren't 2x or 3x; they are 100x in minutes. When Bitcoin rallies, your infrastructure feels the heat instantly.
+
+## Key Learnings
+
+1.  **Fail Gracefully**: Systems *will* break. The goal isn't 100% uptime (though we try); it's ensuring that when one service fails, it doesn't cascade.
+2.  **Database Locking**: In finance, race conditions are fatal. We spent weeks optimizing row-level locking strategies to ensure ledger integrity.
+3.  **Observability**: You can't fix what you can't see. We invested heavily in ELK stack and Prometheus to get real-time insights.
+
+## The Human Element
+
+Scaling tech is hard. Scaling teams is harder. I learned that as an engineering leader, my job wasn't just to write code, but to write the *playbooks* that allowed 50 other engineers to write code safely.
